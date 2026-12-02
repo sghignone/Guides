@@ -1,6 +1,8 @@
 # Guides
 
-Operational guides and how-tos. Each guide is self-contained.
+Operational guides and how-tos for people exploring DIY AI: running models locally, on their own machines, often within tight hardware limits (no dedicated GPU, shared memory, laptops). Each guide is self-contained.
+
+> **Disclaimer:** These guides come from hands-on experimentation and may contain errors or become outdated as tools evolve. Verify each step on your own setup before relying on it.
 
 ## Available guides
 
